@@ -1,18 +1,19 @@
 {
-  "name": "mujoco",
-  "version": "1.0.0",
-  "title": "مكتبة mujoco للغة APL",
-  "description": "محاكي فيزياء MuJoCo. كلمات عربية للغة APL تلف حزمة mujoco.",
-  "entry": "mujoco_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mujoco"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mujoco"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mujoco"
+ "name": "mujoco",
+ "version": "1.0.0",
+ "title": "مكتبة mujoco للغة APL",
+ "description": "محاكي فيزياء MuJoCo. كلمات عربية للغة APL تلف حزمة mujoco.",
+ "entry": "mujoco_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mujoco"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mujoco"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mujoco",
+ "package": "mujoco"
 }
