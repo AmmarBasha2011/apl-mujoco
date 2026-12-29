@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة mujoco للغة APL
 
 محاكي فيزياء MuJoCo. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mujoco`.
